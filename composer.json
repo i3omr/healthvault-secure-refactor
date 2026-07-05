@@ -1,0 +1,16 @@
+{
+    "name": "omar/vulnerablesourcecodeartifactsampanswertemplate-20260704",
+    "require": {
+        "phpunit/phpunit": "^13.2"
+    },
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    },
+    "autoload-dev": {
+        "classmap": [
+            "tests/"
+        ]
+    }
+}
